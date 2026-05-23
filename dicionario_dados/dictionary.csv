@@ -1,0 +1,33 @@
+variavel,descricao,tipo,subtipo
+hotel,"Nome do hotel onde a reserva foi feita (Ex: Resort Hotel, City Hotel).",qualitativa,nominal
+is_canceled,"Indica se a reserva foi cancelada (1 = Sim, 0 = Não).",qualitativa,nominal
+lead_time,Número de dias decorridos entre a data de entrada da reserva no sistema e a data de chegada.,quantitativa,discreta
+arrival_date_year,"Ano da data de chegada (Ex: 2018, 2019, 2020).",quantitativa,discreta
+arrival_date_month,"Mês da data de chegada por extenso em inglês (Ex: July, August).",qualitativa,ordinal
+arrival_date_week_number,Número da semana do ano correspondente à data de chegada (1 a 53).,quantitativa,discreta
+arrival_date_day_of_month,Dia do mês da data de chegada (1 a 31).,quantitativa,discreta
+stays_in_weekend_nights,Número de diárias de fim de semana (sábado ou domingo) que o hóspede permaneceu ou reservou para ficar no hotel.,quantitativa,discreta
+stays_in_week_nights,Número de diárias de dias úteis (segunda a sexta-feira) que o hóspede permaneceu ou reservou para ficar no hotel.,quantitativa,discreta
+adults,Número de adultos incluídos na reserva.,quantitativa,discreta
+children,Número de crianças incluídas na reserva.,quantitativa,discreta
+babies,Número de bebês incluídos na reserva.,quantitativa,discreta
+meal,"Tipo de refeição reservada (BB = Café da manhã, HB = Meia pensão, FB = Pensão completa, SC/Undefined = Sem pacote de refeição).",qualitativa,nominal
+country,"País de origem do hóspede no formato ISO 3166-1 alfa-3 (Ex: PRT, DEU, FRA).",qualitativa,nominal
+market_segment,"Segmento de mercado ao qual a reserva pertence (Ex: Online TA, Offline TA/TO, Groups, Direct, Corporate, Complementary, Aviation).",qualitativa,nominal
+distribution_channel,"Canal de distribuição pelo qual a reserva foi efetuada (Ex: TA/TO = Agência de Viagens/Operadora, Direct = Direto, Corporate, GDS = Sistema Global de Distribuição).",qualitativa,nominal
+is_repeated_guest,"Indica se o hóspede já se hospedou anteriormente no hotel (1 = Sim, 0 = Não).",qualitativa,nominal
+previous_cancellations,Número de reservas anteriores canceladas pelo hóspede antes da reserva atual.,quantitativa,discreta
+previous_bookings_not_canceled,Número de reservas anteriores não canceladas pelo hóspede antes da reserva atual.,quantitativa,discreta
+reserved_room_type,"Código do tipo de quarto reservado pelo hóspede (Ex: A, B, C, D). Os códigos são anonimizados.",qualitativa,nominal
+assigned_room_type,Código do tipo de quarto efetivamente atribuído ao hóspede na chegada. Pode diferir do quarto reservado por questões operacionais ou upgrades.,qualitativa,nominal
+booking_changes,Número de alterações realizadas na reserva desde o momento da entrada no sistema até o check-in ou cancelamento.,quantitativa,discreta
+deposit_type,"Tipo de depósito realizado para garantir a reserva (No Deposit = Sem depósito, Non Refund = Depósito não reembolsável, Refundable = Depósito reembolsável).",qualitativa,nominal
+agent,Identificador numérico da agência de viagens responsável pela reserva. Valor nulo indica reserva sem agência intermediária.,qualitativa,nominal
+company,Identificador numérico da empresa responsável pelo pagamento da reserva. Valor nulo indica que não há empresa vinculada.,qualitativa,nominal
+days_in_waiting_list,Número de dias que a reserva ficou na lista de espera antes de ser confirmada ao cliente.,quantitativa,discreta
+customer_type,"Tipo de cliente associado à reserva (Transient = Transitório, Contract = Contratado, Group = Grupo, Transient-Party = Grupo transitório).",qualitativa,nominal
+adr,"Tarifa Diária Média (Average Daily Rate), calculada pela divisão da soma das transações de hospedagem pelo número total de diárias.",quantitativa,contínua
+required_car_parking_spaces,Número de vagas de estacionamento solicitadas pelo hóspede.,quantitativa,discreta
+total_of_special_requests,"Número total de pedidos especiais feitos pelo hóspede (Ex: cama extra, andar alto, quarto acessível).",quantitativa,discreta
+reservation_status,"Status final da reserva (Check-Out = Hóspede realizou check-out, Canceled = Reserva cancelada, No-Show = Hóspede não compareceu).",qualitativa,nominal
+reservation_status_date,Data em que o último status da reserva foi registrado no sistema.,qualitativa,ordinal
